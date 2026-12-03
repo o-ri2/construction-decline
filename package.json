@@ -1,0 +1,10 @@
+{
+  "name": "구축과-쇠락",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "node exhibit-server.mjs",
+    "exhibit": "node exhibit-server.mjs",
+    "serve": "node exhibit-server.mjs"
+  }
+}
