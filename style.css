@@ -957,11 +957,23 @@ body,
 }
 
 .collapse-result__hint {
+  display: flex;
+  align-items: center;
+  gap: 0.45em;
   margin: 0;
   font-family: var(--term-font);
   font-size: clamp(calc(11px * 1.4), calc(2.4vmin * 1.4), calc(14px * 1.4));
   color: var(--arcade-label);
   letter-spacing: 0.04em;
+}
+
+.collapse-result__btn {
+  display: block;
+  width: 1.15em;
+  height: 1.15em;
+  flex-shrink: 0;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
 }
 
 .data-dump {
